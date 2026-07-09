@@ -1,0 +1,271 @@
+/* Blog turístico de Chincha - HTML y CSS */
+:root{
+    --marron:#6B3F24;
+    --morado:#6A1B9A;
+    --azul:#1565C0;
+    --blanco:#fff;
+    --texto:#2D2D2D;
+    --fondo:#F8F8F8;
+    --sombra:rgba(0,0,0,.12)
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box
+}
+html
+{
+    scroll-behavior:smooth
+}
+body
+{font-family:Arial,Helvetica,sans-serif;
+    background:var(--fondo);
+    color:var(--texto);
+    line-height:1.6
+}
+.header
+{background:var(--marron);
+    color:white;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    position:sticky;
+    top:0;z-index:100
+}
+.logo
+{
+    font-size:24px;
+    font-weight:bold
+}
+.nav a
+{
+    color:white;
+    text-decoration:none;
+    margin-left:18px;
+    font-weight:bold;
+    font-size:15px
+}
+.nav a:hover
+{
+    color:#ead8ff
+}
+.hero
+{
+    min-height:420px;
+    background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url("img/chincha-principal.jpg");
+    background-size:cover;
+    background-position:center;
+    color:white;display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:40px 8%
+}
+.hero h1
+{
+    font-size:48px;
+    margin-bottom:15px
+}
+.hero p
+{
+    font-size:20px;
+    margin-bottom:25px
+}
+.btn
+{
+    display:inline-block;
+    background:var(--morado);
+    color:white;
+    padding:12px 22px;
+    text-decoration:none;
+    border-radius:6px;
+    font-weight:bold;
+    transition:.3s
+}
+.btn:hover
+{
+    background:var(--azul);
+    transform:translateY(-2px)
+}
+.btn-secondary
+{
+    background:var(--azul)
+}
+.btn-secondary:hover
+{
+    background:var(--marron)
+}
+.container
+{
+    width:84%;
+    max-width:1150px;
+    margin:auto;
+    padding:55px 0
+}
+.section-title
+{text-align:center;
+    color:var(--marron);
+    font-size:32px;
+    margin-bottom:12px
+}
+.section-subtitle
+{
+    text-align:center;
+    max-width:750px;
+    margin:0 auto 35px;
+    color:#555
+}
+.grid
+{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:24px
+}
+.card
+{
+    background:white;
+    border-radius:12px;
+    box-shadow:0 4px 14px var(--sombra);
+    overflow:hidden;
+    transition:.3s
+}
+.card:hover
+{
+    transform:translateY(-5px)
+}
+.card img
+{
+    width:100%;height:200px;
+    object-fit:cover;
+    background:#ddd
+}
+.card-content
+{
+    padding:20px
+}
+.card h3
+{
+    color:var(--morado);
+    margin-bottom:10px
+}
+.card p
+{
+    margin-bottom:12px
+}
+.page-hero
+{
+    background:var(--azul);
+    color:white;
+    text-align:center;
+    padding:70px 8%
+}
+.page-hero h1
+{
+    font-size:40px;
+    margin-bottom:10px
+}
+.info-box
+{
+    background:white;
+    padding:25px;
+    border-left:6px solid var(--morado);
+    box-shadow:0 4px 14px var(--sombra);
+    margin-bottom:28px;
+    border-radius:8px
+}
+.footer {
+  background-color: #eeeeee;
+  color: #333;
+  padding: 25px 8% 10px;
+  margin-top: 40px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 35px;
+  flex-wrap: wrap;
+}
+
+.footer-box {
+  flex: 1;
+  min-width: 220px;
+}
+
+.footer-box h3 {
+  color: #6B3F24;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  font-size: 16px;
+}
+
+.footer-box p {
+  font-size: 14px;
+}
+
+.footer-logo {
+    width: 90px;
+    height: 90px;
+    margin-right: 18px;
+    background: white;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,.15);
+}
+
+.footer-logo img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.footer-box:first-child {
+  display: flex;
+  align-items: center;
+}
+
+.footer-links {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  gap: 5px 25px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  color: #6A1B9A;
+}
+
+.social-icons {
+  display: flex;
+  gap: 18px;
+  font-size: 32px;
+}
+
+.social-icons span {
+  background-color: #555;
+  color: white;
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid #ccc;
+  padding-top: 10px;
+  font-size: 13px;
+}
